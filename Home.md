@@ -1,6 +1,6 @@
 Welcome to the SondePredict wiki!
 
-* [How to build the `pred` binary](https://github.com/trevor229/SondePredict/wiki/Building-the-pred-binary)
-    * Exact same procedure as the original
+* [Main Setup](https://github.com/trevor229/SondePredict/wiki/Main-Setup)
+    * Nearly identical setup as original, some Windows/OSX things removed
 
 * [How and what to configure](https://github.com/trevor229/SondePredict/wiki/Configuration)
