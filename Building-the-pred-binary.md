@@ -1,4 +1,4 @@
-## 2. Building the Predictor
+## Building the Predictor
 The predictor itself is a binary ('pred'), which we (currently) build seperately, using CMake.
 You may need to install `cmake` and `libglib2.0-dev` via your package manager before building, i.e.
 ```
