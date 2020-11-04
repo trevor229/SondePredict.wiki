@@ -22,6 +22,6 @@
 ## Things to note:
 
 * sonde_predict.sh
-  * **LATLON_DELTA** - Range in degrees that the prediction uses as a "fudge factor". Default is 10. *strongly* reccomended to leave alone!!
+  * **LATLON_DELTA** - Range in degrees that the prediction uses as a "fudge factor". Default is 10. *Strongly* recommended to leave alone!!
 * index.html
   * **map_centre_zoom** - The level of zoom the map defaults to. 8 seems to be good to view most of your home state
